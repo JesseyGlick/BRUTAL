@@ -181,3 +181,9 @@ Before opening a PR, read [CONTRIBUTING.md](CONTRIBUTING.md). It covers scope, w
 BRUTAL was made by the RocketWerkz Enterprise team and others, named in [CONTRIBUTORS.md](CONTRIBUTORS.md). When we talk about wanting credit for BRUTAL, these are the people we are talking about.
 
 BRUTAL is Copyright (c) 2024 Ahwoo Limited.
+
+
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Released under MIT.
+If this helps you, drop a ⭐.
